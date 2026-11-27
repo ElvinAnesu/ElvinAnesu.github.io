@@ -15,6 +15,12 @@ This is the Google Play developer website and the host of `app-ads.txt` for AdMo
 - Privacy: https://elvinanesu.github.io/cops-and-robbers/privacy.html
 - Terms: https://elvinanesu.github.io/cops-and-robbers/terms.html
 - app-ads.txt: https://elvinanesu.github.io/app-ads.txt
+- Majita legal hub: https://elvinanesu.github.io/majita/
+- Majita Privacy Policy: https://elvinanesu.github.io/majita/privacy-policy.html
+- Majita Terms & Conditions: https://elvinanesu.github.io/majita/terms.html
+- Majita Community Guidelines: https://elvinanesu.github.io/majita/community-guidelines.html
+- Majita Account & Data Deletion: https://elvinanesu.github.io/majita/delete-account.html
+- Majita Child Safety Standards: https://elvinanesu.github.io/majita/child-safety.html
 
 Support email: appsupport@startumafrica.com
 
